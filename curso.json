@@ -1,19 +1,19 @@
 {
   "id": "capcut-ia-v62",
-  "titulo": "CapCut para Criadores de Vídeo IA v6.2",
-  "titulo_html": "Dê sentido <em>a cada corte</em>",
+  "titulo": "CapCut para Criadores de VÃ­deo IA v6.2",
+  "titulo_html": "DÃª sentido <em>a cada corte</em>",
   "curso_curto": "CapCut para Criadores v6.2",
-  "kicker": "CapCut v6.2 · 6 módulos · 18 aulas",
-  "lead": "Organize clipes, escolha cortes, controle movimento e som, revise legendas e entregue um vídeo vertical conferido.",
+  "kicker": "CapCut v6.2 Â· 6 mÃ³dulos Â· 18 aulas",
+  "lead": "Organize clipes, escolha cortes, controle movimento e som, revise legendas e entregue um vÃ­deo vertical conferido.",
   "imagem_trilha": "assets/img/trilha.webp",
   "alt_trilha": "Editora e professor organizam um convite para uma oficina de jardinagem.",
-  "rodape": "CapCut para Criadores v6.2 · INEMA.CLUB PRO · <a href=\"landing.html\">sobre o curso</a>",
+  "rodape": "CapCut para Criadores v6.2 Â· ARCKHÉ AI PRO Â· <a href=\"landing.html\">sobre o curso</a>",
   "landing": "landing.html",
   "glossario": true,
   "modulos": [
     {
-      "titulo": "Módulo 1 · Abra um projeto que você consegue reencontrar",
-      "resumo": "Organize fontes, reconheça a interface e monte uma primeira sequência vertical.",
+      "titulo": "MÃ³dulo 1 Â· Abra um projeto que vocÃª consegue reencontrar",
+      "resumo": "Organize fontes, reconheÃ§a a interface e monte uma primeira sequÃªncia vertical.",
       "aulas": [
         1,
         2,
@@ -21,8 +21,8 @@
       ]
     },
     {
-      "titulo": "Módulo 2 · Corte, duração e movimento",
-      "resumo": "Divida clipes, experimente congelamento e reversão, e controle aproximações com dois pontos.",
+      "titulo": "MÃ³dulo 2 Â· Corte, duraÃ§Ã£o e movimento",
+      "resumo": "Divida clipes, experimente congelamento e reversÃ£o, e controle aproximaÃ§Ãµes com dois pontos.",
       "aulas": [
         4,
         5,
@@ -30,8 +30,8 @@
       ]
     },
     {
-      "titulo": "Módulo 3 · Fundo, máscara e velocidade",
-      "resumo": "Escolha o recorte adequado e experimente mudanças de tempo sem confundir o público.",
+      "titulo": "MÃ³dulo 3 Â· Fundo, mÃ¡scara e velocidade",
+      "resumo": "Escolha o recorte adequado e experimente mudanÃ§as de tempo sem confundir o pÃºblico.",
       "aulas": [
         7,
         8,
@@ -39,8 +39,8 @@
       ]
     },
     {
-      "titulo": "Módulo 4 · Texto, cor e efeitos",
-      "resumo": "Acrescente informação legível e acabamento consistente, mantendo a montagem compreensível.",
+      "titulo": "MÃ³dulo 4 Â· Texto, cor e efeitos",
+      "resumo": "Acrescente informaÃ§Ã£o legÃ­vel e acabamento consistente, mantendo a montagem compreensÃ­vel.",
       "aulas": [
         10,
         11,
@@ -48,7 +48,7 @@
       ]
     },
     {
-      "titulo": "Módulo 5 · Voz, pulso e legendas",
+      "titulo": "MÃ³dulo 5 Â· Voz, pulso e legendas",
       "resumo": "Organize som, experimente cortes no ritmo e revise texto sincronizado com a fala.",
       "aulas": [
         13,
@@ -57,8 +57,8 @@
       ]
     },
     {
-      "titulo": "Módulo 6 · Finalize e entregue um arquivo conferido",
-      "resumo": "Revise a montagem completa, exporte com parâmetros claros e prepare uma publicação responsável.",
+      "titulo": "MÃ³dulo 6 Â· Finalize e entregue um arquivo conferido",
+      "resumo": "Revise a montagem completa, exporte com parÃ¢metros claros e prepare uma publicaÃ§Ã£o responsÃ¡vel.",
       "aulas": [
         16,
         17,
