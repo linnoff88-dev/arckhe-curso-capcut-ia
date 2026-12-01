@@ -2,7 +2,7 @@
 
 25/09/2026. Protocolo TESTE-HUMANO da skill v6. Personas: Nanda, 28 anos, editora iniciante; Jorge, 60 anos, professor leigo. Leitura no celular durante um intervalo; o curso informa na aula 1 que o aplicativo de computador é a referência operacional. Nêo houve execuçêo no CapCut nem teste com pessoas reais.
 
-Evidências: AGENTS.md e context/overview.md já lidos nesta revisêo do curso; HTML das aulas 16–18; instruções da aula 1 sobre projeto e fontes; context/clipes-verificacao.json. Inspeçêo por view_image dos originais assets/img/aula-16.webp a aula-18.webp e das capturas 02, 04, 06 e 08 de cada aula em output/curso-capcut-ia/capturas. As capturas sêo legíveis em 390px e os moldes quebram linha sem corte lateral.
+Evidências: AGENTS.md e context/overview.md já lidos nesta revisêo do curso; HTML das aulas 16–18; instruções da aula 1 sobre projeto e fontes; context/clipes-verificacao.json. Inspeçêo por view_image dos originais assets/img/aula-16.webp a aula-18.webp e das capturas 02, 04, 06 e 08 de cada aula em output/arckhe-curso-capcut-ia/capturas. As capturas sêo legíveis em 390px e os moldes quebram linha sem corte lateral.
 
 ## Aula 16 — Faça a revisêo de imagem e som
 

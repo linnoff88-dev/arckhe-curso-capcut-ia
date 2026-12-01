@@ -2,7 +2,7 @@
 
 Data: 25/09/2026. Aplicaçêo do TESTE-HUMANO da skill v6. Personas: Nanda, 28 anos, editora iniciante; Jorge, 60 anos, professor leigo, usuário de celular e chat básico. Simulaçêo de leitura em intervalo de cerca de quinze minutos; nêo houve execuçêo no CapCut nem teste com pessoas reais.
 
-Evidências: AGENTS.md, context/overview.md, fontes editoriais em context/aulas-editoriais.json e context/conteudo-base.json, aulas/aula-7.html a aula-9.html e respectivas seções v-aula-N em curso.html. Conferidos pré-requisitos das aulas 1, 2, 4, 5 e 6. Originais assets/img/aula-7.webp a aula-9.webp e capturas móveis 02, 04, 06 e 08 das três aulas inspecionados por view_image em output/curso-capcut-ia/capturas. As capturas mostram texto legível e moldes quebrando linha sem cortes laterais.
+Evidências: AGENTS.md, context/overview.md, fontes editoriais em context/aulas-editoriais.json e context/conteudo-base.json, aulas/aula-7.html a aula-9.html e respectivas seções v-aula-N em curso.html. Conferidos pré-requisitos das aulas 1, 2, 4, 5 e 6. Originais assets/img/aula-7.webp a aula-9.webp e capturas móveis 02, 04, 06 e 08 das três aulas inspecionados por view_image em output/arckhe-curso-capcut-ia/capturas. As capturas mostram texto legível e moldes quebrando linha sem cortes laterais.
 
 O kit assets/kit-capcut.zip existe e passou na verificaçêo de integridade interna. Contém cena-1.mp4 a cena-4.mp4, quatro imagens e LEIA-ME.md. As atividades citam arquivos existentes. A aula 1 esclarece que os clipes sêo aproximações de imagens criadas no Codex, sem açêo filmada; essa distinçêo reaparece na aula 9. Esta revisêo nêo certifica funções disponíveis em todas as versões ou planos do editor.
 

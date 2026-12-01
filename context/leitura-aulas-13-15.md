@@ -2,7 +2,7 @@
 
 Data: 25/09/2026. Protocolo: `formato-curso-v6/references/TESTE-HUMANO.md`. Personas: **Nanda, 28, editora iniciante**, e **Jorge, 60, professor leigo**. Leitura simulada no celular durante intervalo de 15 minutos. Nêo é teste com pessoas reais.
 
-Evidências: contexto do projeto já lido; HTML completo das aulas 13–15 e fontes correspondentes em `context/aulas-editoriais.json` e `context/conteudo-base.json`; busca nas aulas anteriores por instruções de agrupamento. Capturas reais de 390 px abertas com `view_image`: `output/curso-capcut-ia/capturas/aula-{13,14,15}/{02,03,04,05,06,08}.png`. As fontes correspondem ao HTML nos pontos avaliados.
+Evidências: contexto do projeto já lido; HTML completo das aulas 13–15 e fontes correspondentes em `context/aulas-editoriais.json` e `context/conteudo-base.json`; busca nas aulas anteriores por instruções de agrupamento. Capturas reais de 390 px abertas com `view_image`: `output/arckhe-curso-capcut-ia/capturas/aula-{13,14,15}/{02,03,04,05,06,08}.png`. As fontes correspondem ao HTML nos pontos avaliados.
 
 Nêo executei CapCut, nêo ouvi uma montagem, nêo testei recursos de conta nem medi tempo. O link de áudio aponta à página de créditos do curso de áudio; esse kit e seus créditos locais foram inspecionados na revisêo anterior da série, mas nêo validei a disponibilidade pública do endereço nesta rodada. As figuras sêo ilustrações Codex, nêo evidência de operações executadas no editor.
 

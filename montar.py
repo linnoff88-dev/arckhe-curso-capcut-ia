@@ -33,7 +33,7 @@ def window(d):
 
 def extra_visual(n):
     if n in [1,3,6]:return '<div class="calma"><p><a href="assets/kit-capcut.zip" download>Baixar kit de quatro clipes e imagens</a> · <a href="creditos.html">Origem do material</a></p><p>Quatro imagens do Codex animadas com aproximaçêo. Cada clipe tem cinco segundos, sem áudio; nêo sêo ações filmadas nem crescimento real de plantas.</p></div>'
-    if n==13:return '<p><a href="https://linnoff88-dev.github.io/ de áudio e condições de uso no curso de áudio</a>. Grave uma voz própria para o caso Verde Perto.</p>'
+    if n==13:return '<p><a href="https://linnoff88-dev.github.io/arckhe-curso-capcut-ia/ de áudio e condições de uso no curso de áudio</a>. Grave uma voz própria para o caso Verde Perto.</p>'
     if n in [17,18]:return '<p><a href="assets/video/cena-1.mp4">Rever um clipe de origem</a>. Este arquivo é material de exercício, nêo o projeto final editado pelo aluno.</p>'
     return ''
 

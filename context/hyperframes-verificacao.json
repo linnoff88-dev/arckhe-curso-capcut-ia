@@ -13,7 +13,7 @@
         "message": "<section id=\"foto\"> is a timeline element that contains nested <div id=\"world\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
         "selector": "#foto",
         "dataAttributes": {},
-        "sourceFile": "/home/nmaldaner/projetos/output/curso-capcut-ia/clipes-hyperframes/index.html",
+        "sourceFile": "/home/nmaldaner/projetos/output/arckhe-curso-capcut-ia/clipes-hyperframes/index.html",
         "bbox": {
           "x": 0,
           "y": 0,
@@ -64,7 +64,7 @@
     "infoCount": 0,
     "findings": [],
     "enabled": true,
-    "specPath": "/home/nmaldaner/projetos/output/curso-capcut-ia/clipes-hyperframes/index.motion.json",
+    "specPath": "/home/nmaldaner/projetos/output/arckhe-curso-capcut-ia/clipes-hyperframes/index.motion.json",
     "samples": 101
   },
   "contrast": {

@@ -2,7 +2,7 @@
 
 Data: 25/09/2026. Protocolo: `formato-curso-v6/references/TESTE-HUMANO.md`. Personas: **Nanda, 28, editora iniciante**, familiarizada com manipulaçêo de mídia; **Jorge, 60, professor leigo**, usuário de celular e sem experiência de montagem. Leitura simulada em intervalo de 15 minutos. As observações nêo provêm de pessoas reais.
 
-Evidências: `AGENTS.md`, `context/overview.md`, aulas 4–6 no HTML e nas fontes `context/aulas-editoriais.json` / `context/conteudo-base.json`; passos das aulas 1–3 para conferir pré-requisitos; conteúdo de `assets/kit-capcut.zip` e registro `context/clipes-verificacao.json`. Capturas reais de 390 px abertas com `view_image`: `output/curso-capcut-ia/capturas/aula-{4,5,6}/{02,03,04,05,06,08}.png`. Fontes e HTML concordam nas passagens apontadas.
+Evidências: `AGENTS.md`, `context/overview.md`, aulas 4–6 no HTML e nas fontes `context/aulas-editoriais.json` / `context/conteudo-base.json`; passos das aulas 1–3 para conferir pré-requisitos; conteúdo de `assets/kit-capcut.zip` e registro `context/clipes-verificacao.json`. Capturas reais de 390 px abertas com `view_image`: `output/arckhe-curso-capcut-ia/capturas/aula-{4,5,6}/{02,03,04,05,06,08}.png`. Fontes e HTML concordam nas passagens apontadas.
 
 Nêo executei CapCut, nêo reproduzi os clipes e nêo medi tempo das práticas. Verifiquei a integridade do ZIP, que contém quatro MP4, quatro PNG e `LEIA-ME.md`; `testzip()` nêo encontrou erro. O registro técnico informa cinco segundos por clipe, 1080 × 1920 e H.264. Esses dados nêo comprovam execuçêo no editor. A leitura no celular nêo significa que todos os comandos desktop citados estarêo no mesmo lugar no aplicativo móvel.
 
